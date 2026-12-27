@@ -81,4 +81,6 @@ Not AI:
 - [CMU Database Systems](https://www.youtube.com/playlist?list=PLSE8ODhjZXja3hgmuwhf89qboV1kOxMx7)
   
 - [Quant](https://www.youtube.com/watch?v=rp-ErKtYoa0)
+
+- [@EigenSteve](https://www.youtube.com/@Eigensteve/videos)
     
